@@ -1,0 +1,14 @@
+[project]
+name = "data-integration"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "fastapi[standard]>=0.136.3",
+    "pandas>=3.0.3",
+    "python-multipart>=0.0.29",
+]
+
+[tool.fastapi]
+entrypoint = "src.main:app"
